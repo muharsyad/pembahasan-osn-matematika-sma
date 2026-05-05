@@ -1,0 +1,61 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 16f9d8ea-f381-4543-aa30-1f9233777d1b
+  title: Pembahasan OSN Matematika SMA Tahun 2002 - 2023
+  # description:
+  # keywords: []
+  # authors: []
+  # github:
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  toc:
+    - file: index.md
+    - file: 2023.md
+      title: '2023'
+    - file: 2022.md
+      title: '2022'
+    - file: 2021.md
+      title: '2021'
+    - file: 2020.md
+      title: '2020'
+    - file: 2019.md
+      title: '2019'
+    - file: 2018.md
+      title: '2018'
+    - file: 2017.md
+      title: '2017'
+    - file: 2016.md
+      title: '2016'
+    - file: 2015.md
+      title: '2015'
+    - file: 2014.md
+      title: '2014'
+    - file: 2013.md
+      title: '2013'
+    - file: 2012.md
+      title: '2012'
+    - file: 2011.md
+      title: '2011'
+    - file: 2010.md
+      title: '2010'
+    - file: 2009.md
+      title: '2009'
+    - file: 2008.md
+      title: '2008'
+    - file: 2007.md
+      title: '2007'
+    - file: 2006.md
+      title: '2006'
+    - file: 2005.md
+      title: '2005'
+    - file: 2004.md
+      title: '2004'
+    - file: 2003.md
+      title: '2003'
+    - file: 2002.md
+      title: '2002'
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
